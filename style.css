@@ -1,0 +1,45 @@
+*{
+    padding: 0;
+    margin: 0;
+
+}
+
+#e-comerce-head{
+    font-weight: bold;
+    font-size: 24px;
+}
+.men-product{
+display: inline-flex;
+display: flex;
+flex-wrap: wrap;
+}
+.card{
+    margin-left: 22px;
+}
+#mens-head{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+/* women clothes */
+.women-product{
+    display: inline-flex;
+    display: flex;
+flex-wrap: wrap;
+}
+#womens-head{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#kids-head{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
